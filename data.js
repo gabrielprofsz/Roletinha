@@ -1,14 +1,15 @@
 /* =========================================================
    CATÁLOGO COMPLETO — Documento Mestre + Atualização Oficial
    de Roletas e Categorização.
-   9 roletas especializadas, 325 produtos ao todo.
+   9 roletas especializadas, 328 produtos ao todo.
    Olhos, Body Splash e Blush foram corrigidos conforme o
    documento de atualização; as demais roletas continuam iguais.
    Últimos adicionados: Sephora (Iris Shimmer, Stone, Fresh Mint) e
    MAC (Strawberry Milk) em Olhos; Gucci (Flora Intense) em Body
    Splash; LOTR (Fangorn) em Boca; 7 esmaltes novos (Sakura, The
    goblin battle, Doomed to rule, Firey, Little tree, As the world
-   falls down, I am inevitable) no lugar do "Deep vintage", removido.
+   falls down, I am inevitable) no lugar do "Deep vintage", removido;
+   mais 3 esmaltes (Blood spatter, Caladium, Marceline).
    marca: "" = não foi possível identificar a marca pelo nome.
    cor/funcao/combina ficam propositalmente em branco.
    ========================================================= */
@@ -277,6 +278,9 @@ const CATALOGO = [
   { id: "esmalte_051", nome: "Little tree", marca: "", tipo: "outros", categoriaRoleta: "esmalte", cor: "", funcao: "", combina: "", climas: [], ativo: true },
   { id: "esmalte_052", nome: "As the world falls down", marca: "", tipo: "outros", categoriaRoleta: "esmalte", cor: "", funcao: "", combina: "", climas: [], ativo: true },
   { id: "esmalte_053", nome: "I am inevitable", marca: "", tipo: "outros", categoriaRoleta: "esmalte", cor: "", funcao: "", combina: "", climas: [], ativo: true },
+  { id: "esmalte_054", nome: "Blood spatter", marca: "", tipo: "outros", categoriaRoleta: "esmalte", cor: "", funcao: "", combina: "", climas: [], ativo: true },
+  { id: "esmalte_055", nome: "Caladium", marca: "", tipo: "outros", categoriaRoleta: "esmalte", cor: "", funcao: "", combina: "", climas: [], ativo: true },
+  { id: "esmalte_056", nome: "Marceline", marca: "", tipo: "outros", categoriaRoleta: "esmalte", cor: "", funcao: "", combina: "", climas: [], ativo: true },
   { id: "esmalte_efeito_001", nome: "Lembranças", marca: "", tipo: "outros", categoriaRoleta: "esmalte_efeito", cor: "", funcao: "", combina: "", climas: [], ativo: true },
   { id: "esmalte_efeito_002", nome: "Chega e arrasa", marca: "", tipo: "outros", categoriaRoleta: "esmalte_efeito", cor: "", funcao: "", combina: "", climas: [], ativo: true },
   { id: "esmalte_efeito_003", nome: "Diamante azul", marca: "", tipo: "outros", categoriaRoleta: "esmalte_efeito", cor: "", funcao: "", combina: "", climas: [], ativo: true },
