@@ -1,7 +1,7 @@
 /* =========================================================
    CATÁLOGO COMPLETO — Documento Mestre + Atualização Oficial
    de Roletas e Categorização.
-   9 roletas especializadas, 328 produtos ao todo.
+   9 roletas especializadas, 331 produtos ao todo.
    Olhos, Body Splash e Blush foram corrigidos conforme o
    documento de atualização; as demais roletas continuam iguais.
    Últimos adicionados: Sephora (Iris Shimmer, Stone, Fresh Mint) e
@@ -9,7 +9,8 @@
    Splash; LOTR (Fangorn) em Boca; 7 esmaltes novos (Sakura, The
    goblin battle, Doomed to rule, Firey, Little tree, As the world
    falls down, I am inevitable) no lugar do "Deep vintage", removido;
-   mais 3 esmaltes (Blood spatter, Caladium, Marceline).
+   mais 3 esmaltes (Blood spatter, Caladium, Marceline); mais 3 body
+   splashes (Ofie Ube, YB Goxxtosa, YB Pistachio paradise).
    marca: "" = não foi possível identificar a marca pelo nome.
    cor/funcao/combina ficam propositalmente em branco.
    ========================================================= */
@@ -136,6 +137,9 @@ const CATALOGO = [
   { id: "splash_024", nome: "YB Milk dream", marca: "YB", tipo: "outros", categoriaRoleta: "splash", cor: "", funcao: "", combina: "", climas: [], ativo: true },
   { id: "splash_025", nome: "YB Caramel glow", marca: "YB", tipo: "outros", categoriaRoleta: "splash", cor: "", funcao: "", combina: "", climas: [], ativo: true },
   { id: "splash_026", nome: "Gucci Flora Intense", marca: "Gucci", tipo: "outros", categoriaRoleta: "splash", cor: "", funcao: "", combina: "", climas: [], ativo: true },
+  { id: "splash_027", nome: "Ofie Ube", marca: "Ofie", tipo: "outros", categoriaRoleta: "splash", cor: "", funcao: "", combina: "", climas: [], ativo: true },
+  { id: "splash_028", nome: "YB Goxxtosa", marca: "YB", tipo: "outros", categoriaRoleta: "splash", cor: "", funcao: "", combina: "", climas: [], ativo: true },
+  { id: "splash_029", nome: "YB Pistachio paradise", marca: "YB", tipo: "outros", categoriaRoleta: "splash", cor: "", funcao: "", combina: "", climas: [], ativo: true },
   { id: "olhos_001", nome: "Oceane Flame", marca: "Oceane", tipo: "olhos", categoriaRoleta: "olhos", cor: "", funcao: "", combina: "", climas: [], ativo: true },
   { id: "olhos_002", nome: "Oceane Romance", marca: "Oceane", tipo: "olhos", categoriaRoleta: "olhos", cor: "", funcao: "", combina: "", climas: [], ativo: true },
   { id: "olhos_003", nome: "Oceane Dreamer", marca: "Oceane", tipo: "olhos", categoriaRoleta: "olhos", cor: "", funcao: "", combina: "", climas: [], ativo: true },
