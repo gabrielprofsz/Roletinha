@@ -307,6 +307,7 @@ button {
 .action-tile--maos .action-icon { background: #FBF1DC; }
 .action-tile--rosto .action-icon { background: #FCE8ED; }
 .action-tile--splash .action-icon { background: #E6F7EE; }
+.action-tile--protetor .action-icon { background: #FFF1D6; }
 
 .action-tile--combo .action-icon {
   background: rgba(255,255,255,.2);
@@ -674,6 +675,10 @@ button {
   grid-template-columns: repeat(2, 1fr);
   gap: 12px 10px;
   width: 100%;
+}
+
+.reel-wrap--combo:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
 }
 
 .reel-wrap--combo {
