@@ -36,6 +36,7 @@ const COMBO_CATEGORIAS = [
   { key: "base", label: "base/corretivo", roletas: ["base"] },
   { key: "anel", label: "anel", roletas: ["anel"] },
   { key: "olhos", label: "olhos", roletas: ["olhos"] },
+  { key: "protetor", label: "protetor solar", roletas: ["protetor"] },
 ];
 
 // cor-base por roleta, só pra pintar as fatias da roda (não é dado do produto — cor real fica em branco no catálogo)
@@ -49,6 +50,7 @@ const COR_BASE_ROLETA = {
   anel: "#C9A24B",
   base: "#B08968",
   cilios: "#4C7A72",
+  protetor: "#E8913A",
 };
 
 // gera uma variação de tom a partir da cor-base, pra distinguir fatias dentro da mesma roleta
