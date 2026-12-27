@@ -1,7 +1,7 @@
 /* =========================================================
    CATÁLOGO COMPLETO — Documento Mestre + Atualização Oficial
    de Roletas e Categorização.
-   9 roletas especializadas, 331 produtos ao todo.
+   10 roletas especializadas, 339 produtos ao todo.
    Olhos, Body Splash e Blush foram corrigidos conforme o
    documento de atualização; as demais roletas continuam iguais.
    Últimos adicionados: Sephora (Iris Shimmer, Stone, Fresh Mint) e
@@ -10,7 +10,10 @@
    goblin battle, Doomed to rule, Firey, Little tree, As the world
    falls down, I am inevitable) no lugar do "Deep vintage", removido;
    mais 3 esmaltes (Blood spatter, Caladium, Marceline); mais 3 body
-   splashes (Ofie Ube, YB Goxxtosa, YB Pistachio paradise).
+   splashes (Ofie Ube, YB Goxxtosa, YB Pistachio paradise); 3 itens
+   Ct1g removidos de Olhos (Submerso, delineador preto, Interestelar);
+   3 Clinique (Black/Nude/Pink Honey) em Boca; nova roleta Protetor
+   Solar com 8 itens.
    marca: "" = não foi possível identificar a marca pelo nome.
    cor/funcao/combina ficam propositalmente em branco.
    ========================================================= */
@@ -25,6 +28,7 @@ const CATEGORIAS_ROLETA = {
   anel: { label: "Anel", emoji: "💍" },
   base: { label: "Base / Corretivo", emoji: "🧴" },
   cilios: { label: "Máscara de Cílios", emoji: "👁️" },
+  protetor: { label: "Protetor Solar", emoji: "☀️" },
 };
 
 const CATALOGO = [
@@ -111,6 +115,9 @@ const CATALOGO = [
   { id: "boca_081", nome: "Dudah Rosewood", marca: "Dudah", tipo: "labios", categoriaRoleta: "boca", cor: "", funcao: "", combina: "", climas: [], ativo: true },
   { id: "boca_082", nome: "Dudah Coffee", marca: "Dudah", tipo: "labios", categoriaRoleta: "boca", cor: "", funcao: "", combina: "", climas: [], ativo: true },
   { id: "boca_083", nome: "LOTR Fangorn", marca: "LOTR", tipo: "labios", categoriaRoleta: "boca", cor: "", funcao: "", combina: "", climas: [], ativo: true },
+  { id: "boca_084", nome: "Clinique Black Honey", marca: "Clinique", tipo: "labios", categoriaRoleta: "boca", cor: "", funcao: "", combina: "", climas: [], ativo: true },
+  { id: "boca_085", nome: "Clinique Nude Honey", marca: "Clinique", tipo: "labios", categoriaRoleta: "boca", cor: "", funcao: "", combina: "", climas: [], ativo: true },
+  { id: "boca_086", nome: "Clinique Pink Honey", marca: "Clinique", tipo: "labios", categoriaRoleta: "boca", cor: "", funcao: "", combina: "", climas: [], ativo: true },
   { id: "splash_001", nome: "Boticario Pessegura", marca: "Boticario", tipo: "outros", categoriaRoleta: "splash", cor: "", funcao: "", combina: "", climas: [], ativo: true },
   { id: "splash_002", nome: "Boticario morango e leite", marca: "Boticario", tipo: "outros", categoriaRoleta: "splash", cor: "", funcao: "", combina: "", climas: [], ativo: true },
   { id: "splash_003", nome: "Boticario Deleite", marca: "Boticario", tipo: "outros", categoriaRoleta: "splash", cor: "", funcao: "", combina: "", climas: [], ativo: true },
@@ -173,7 +180,6 @@ const CATALOGO = [
   { id: "olhos_031", nome: "Oceane Copper", marca: "Oceane", tipo: "olhos", categoriaRoleta: "olhos", cor: "", funcao: "", combina: "", climas: [], ativo: true },
   { id: "olhos_032", nome: "Dailus verde", marca: "Dailus", tipo: "olhos", categoriaRoleta: "olhos", cor: "", funcao: "", combina: "", climas: [], ativo: true },
   { id: "olhos_033", nome: "Ct1g Super marinho", marca: "Ct1g", tipo: "olhos", categoriaRoleta: "olhos", cor: "", funcao: "", combina: "", climas: [], ativo: true },
-  { id: "olhos_034", nome: "Ct1g Submerso", marca: "Ct1g", tipo: "olhos", categoriaRoleta: "olhos", cor: "", funcao: "", combina: "", climas: [], ativo: true },
   { id: "olhos_035", nome: "Kiko azul 28", marca: "Kiko", tipo: "olhos", categoriaRoleta: "olhos", cor: "", funcao: "", combina: "", climas: [], ativo: true },
   { id: "olhos_036", nome: "Oceane Golden Brown", marca: "Oceane", tipo: "olhos", categoriaRoleta: "olhos", cor: "", funcao: "", combina: "", climas: [], ativo: true },
   { id: "olhos_037", nome: "Ct1g Super cobre", marca: "Ct1g", tipo: "olhos", categoriaRoleta: "olhos", cor: "", funcao: "", combina: "", climas: [], ativo: true },
@@ -188,8 +194,6 @@ const CATALOGO = [
   { id: "olhos_046", nome: "Oceane Silver", marca: "Oceane", tipo: "olhos", categoriaRoleta: "olhos", cor: "", funcao: "", combina: "", climas: [], ativo: true },
   { id: "olhos_047", nome: "Ct1g Super preto", marca: "Ct1g", tipo: "olhos", categoriaRoleta: "olhos", cor: "", funcao: "", combina: "", climas: [], ativo: true },
   { id: "olhos_048", nome: "Pink21 rosa", marca: "Pink21", tipo: "olhos", categoriaRoleta: "olhos", cor: "", funcao: "", combina: "", climas: [], ativo: true },
-  { id: "olhos_049", nome: "Ct1g delineador preto", marca: "Ct1g", tipo: "olhos", categoriaRoleta: "olhos", cor: "", funcao: "", combina: "", climas: [], ativo: true },
-  { id: "olhos_050", nome: "Ct1g Interestelar", marca: "Ct1g", tipo: "olhos", categoriaRoleta: "olhos", cor: "", funcao: "", combina: "", climas: [], ativo: true },
   { id: "olhos_051", nome: "Kiko 05", marca: "Kiko", tipo: "olhos", categoriaRoleta: "olhos", cor: "", funcao: "", combina: "", climas: [], ativo: true },
   { id: "olhos_052", nome: "Sheglam Lilac luster", marca: "Sheglam", tipo: "olhos", categoriaRoleta: "olhos", cor: "", funcao: "", combina: "", climas: [], ativo: true },
   { id: "olhos_053", nome: "Bt Teal", marca: "Bt", tipo: "olhos", categoriaRoleta: "olhos", cor: "", funcao: "", combina: "", climas: [], ativo: true },
@@ -359,4 +363,12 @@ const CATALOGO = [
   { id: "cilios_005", nome: "Guava marrom", marca: "Guava", tipo: "outros", categoriaRoleta: "cilios", cor: "", funcao: "", combina: "", climas: [], ativo: true },
   { id: "cilios_006", nome: "Eudora turbo", marca: "Eudora", tipo: "outros", categoriaRoleta: "cilios", cor: "", funcao: "", combina: "", climas: [], ativo: true },
   { id: "cilios_007", nome: "Belas marrom", marca: "Belas", tipo: "outros", categoriaRoleta: "cilios", cor: "", funcao: "", combina: "", climas: [], ativo: true },
+  { id: "protetor_001", nome: "Neutrogena Sunfresh", marca: "Neutrogena", tipo: "outros", categoriaRoleta: "protetor", cor: "", funcao: "", combina: "", climas: [], ativo: true },
+  { id: "protetor_002", nome: "Bioré Aqua Rich", marca: "Bioré", tipo: "outros", categoriaRoleta: "protetor", cor: "", funcao: "", combina: "", climas: [], ativo: true },
+  { id: "protetor_003", nome: "Bioré Airy Hold", marca: "Bioré", tipo: "outros", categoriaRoleta: "protetor", cor: "", funcao: "", combina: "", climas: [], ativo: true },
+  { id: "protetor_004", nome: "Skin Aqua Rosa", marca: "Skin Aqua", tipo: "outros", categoriaRoleta: "protetor", cor: "", funcao: "", combina: "", climas: [], ativo: true },
+  { id: "protetor_005", nome: "Skin Aqua Lilás", marca: "Skin Aqua", tipo: "outros", categoriaRoleta: "protetor", cor: "", funcao: "", combina: "", climas: [], ativo: true },
+  { id: "protetor_006", nome: "Guava bastão", marca: "Guava", tipo: "outros", categoriaRoleta: "protetor", cor: "", funcao: "", combina: "", climas: [], ativo: true },
+  { id: "protetor_007", nome: "Ollie bastão", marca: "Ollie", tipo: "outros", categoriaRoleta: "protetor", cor: "", funcao: "", combina: "", climas: [], ativo: true },
+  { id: "protetor_008", nome: "Beauty of Joseon Relief Sun", marca: "Beauty of Joseon", tipo: "outros", categoriaRoleta: "protetor", cor: "", funcao: "", combina: "", climas: [], ativo: true },
 ];
